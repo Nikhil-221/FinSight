@@ -106,6 +106,25 @@ export default function Home({ updateResult }) {
             Built for individuals and SMEs — powered by AI, backed by data.
           </p>
 
+          <div style={{ marginBottom: "44px" }}>
+            <button
+              onClick={() => navigate("/smart-compliance")}
+              style={{
+                background: "linear-gradient(135deg, #10b981, #14b8a6)",
+                color: "#fff",
+                border: "none",
+                borderRadius: "12px",
+                padding: "14px 24px",
+                fontSize: "15px",
+                fontWeight: 700,
+                cursor: "pointer",
+                boxShadow: "0 8px 28px rgba(16,185,129,0.28)",
+              }}
+            >
+              Smart Compliance Copilot
+            </button>
+          </div>
+
           {/* Stat pills */}
           <div style={{
             display: "flex",

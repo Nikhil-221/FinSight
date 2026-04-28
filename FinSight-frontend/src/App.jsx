@@ -6,6 +6,7 @@ import Home     from "./pages/Home.jsx";
 import Upload   from "./pages/Upload.jsx";
 import Results  from "./pages/Results.jsx";
 import Explain  from "./pages/Explain.jsx";
+import SmartCompliancePage from "./modules/smartCompliance/SmartCompliancePage.jsx";
 
 function App() {
   const [result, setResult] = useState(() => {
@@ -34,6 +35,7 @@ function App() {
         <Route path="/upload/:type" element={<Upload setResult={updateResult} />} />
         <Route path="/results"      element={<Results result={result} analysisType={analysisType} />} />
         <Route path="/explain"      element={<Explain result={result} />} />
+        <Route path="/smart-compliance" element={<SmartCompliancePage />} />
       </Routes>
     </BrowserRouter>
   );

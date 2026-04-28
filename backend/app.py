@@ -11,9 +11,11 @@ from engine.anomaly_detector    import detect_anomalies
 from engine.forecast_engine     import forecast_financials
 from engine.explainability_layer import generate_explanation
 from engine.explain_llm         import explain_risk_llm
+from modules.smart_compliance import smart_compliance_bp
 
 app = Flask(__name__)
 CORS(app)
+app.register_blueprint(smart_compliance_bp, url_prefix="/smart-compliance")
 
 
 # ─── JSON safety net ───────────────────────────────────────────────────────────
